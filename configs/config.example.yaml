@@ -1,0 +1,8 @@
+server:
+  port: 8080
+database:
+  dsn: "postgres://user:pass@localhost:5432/mydb?sslmode=disable"
+logger:
+  level: info
+otel:
+  endpoint: "http://otel-collector:4317"
